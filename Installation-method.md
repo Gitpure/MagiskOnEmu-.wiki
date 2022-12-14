@@ -1,0 +1,1 @@
+- **Install Magisk by using GearLock extension (Android-x86 only)**: Make a GearLock extension to install Magisk so you need to have GearLock installed (This method is deprecated, please use ramdisk/initrd or system method instead!)
